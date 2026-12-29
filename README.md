@@ -5,7 +5,7 @@
 - `index.html`: mặc định bản 08h30.
 - `style.css`: giao diện và ảnh WebP nhúng, không phụ thuộc máy chủ ảnh bên ngoài.
 
-Ngày 09/01/2027, Hội trường Hoàng gia – Trung tâm Hội nghị Hòa Bình.
+Ngày 15/01/2027, Hội trường Hoàng gia – Trung tâm Hội nghị Hòa Bình.
 Lịch trình cả hai bản bắt đầu đón tiếp lúc 08h00.
 
 Website tĩnh, có thể triển khai GitHub Pages từ nhánh main, thư mục root. Chưa cấu hình tự động xuất bản.
