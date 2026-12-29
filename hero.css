@@ -34,3 +34,6 @@
 .hero .rocket{width:29%;right:35.5%;bottom:19%;animation:heroHover 5s ease-in-out infinite}
 }
 @media(prefers-reduced-motion:reduce){.hero .rocket,.hero .rocket:after{animation:none}}
+
+/* Remove decorative dash before company name. */
+.hero .eyebrow:before{content:none;display:none}
